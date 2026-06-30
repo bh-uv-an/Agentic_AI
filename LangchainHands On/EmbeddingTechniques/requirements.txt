@@ -1,0 +1,6 @@
+langchain-openai
+langchain-ollama
+python-dotenv
+chromadb
+sentence_transformers
+langchain_huggingface

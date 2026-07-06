@@ -1,0 +1,7 @@
+langchain
+langchain_groq
+langserve[all] 
+
+#Langchain Runnable
+fastapi
+uvicorn
